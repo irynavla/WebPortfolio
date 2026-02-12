@@ -1,0 +1,171 @@
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  padding: 20px;
+  line-height: 1.6;
+  background-color: #f4f7f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-page {
+  margin-bottom: 10px;
+}
+
+.header {
+  font-size: 10px;
+}
+
+.body-part {
+  display: flex;
+}
+
+.part-a {
+  width: 40%;
+}
+
+.intro-text {
+  background-color: white;
+  border-radius: 15px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.part-b {
+  width: 100%;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+
+.intro-img {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  width: 100%;
+  flex: 1;
+  /* Takes up the remaining space */
+  justify-content: center;
+  align-items: center;
+  gap: 6vw;
+  /* Gap shrinks with window width */
+  padding: 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  /* Prevents horizontal scroll */
+}
+
+.how-to {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  padding: 10px;
+  gap: 6vw;
+  margin-top: 10px;
+}
+
+.methodology {
+  background-color: white;
+  border-radius: 15px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.demo {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  padding: 10px;
+  flex-direction: column;
+  align-items: center;
+  justify-items: center;
+  margin-top: 10px;
+}
+
+.data-struct {
+  background-color: white;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+.gallery {
+  overflow-x: scroll;
+  max-height: 128px;
+}
+
+
+.video {
+  min-width: 250px;
+  max-width: 50%;
+  margin-top: 15px;
+  margin-left: 15px;
+  margin-right: 15px;
+  align-self: center;
+  justify-self: center;
+  display: block;
+}
+
+.creatures {
+  /* This makes the image 20% of the window width */
+  width: 10vw;
+  /* Constraints so it doesn't get crazy big or tiny */
+  max-width: 280px;
+  min-width: 100px;
+  height: auto;
+  /* Maintains aspect ratio */
+  flex-shrink: 1;
+  /* Allows it to shrink to fit */
+  /* border-radius: 15px; */
+  object-fit: contain;
+  display: block;
+}
+
+.creature-gal {
+  background-color: white;
+  border-radius: 15px;
+
+}
+
+
+
+.card-part {
+  background-color: white;
+  margin-top: 10px;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.structure {
+  width: -webkit-fill-available;
+}
+.last-words{
+    background-color: white;
+  border-radius: 15px;
+  margin-top: 10px;
+  padding: 20px;
+}
+
+.button {
+  background: linear-gradient(to right, #007bff, #a55eea);
+  color: white;
+  justify-self: center;
+  align-self: center;
+  padding: 6px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 20px;
+  margin-left: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}

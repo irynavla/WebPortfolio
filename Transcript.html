@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Academic Transcript</title>
+  <link rel="stylesheet" href="styles/Transcript.css">
+</head>
+
+<body>
+  <div id="login-screen" class="login-box">
+    <h2>Restricted Access</h2>
+    <p>Enter password to view transcript</p>
+    <input type="password" id="passwordInput" placeholder="Password">
+    <button onclick="checkPassword()">View Transcript</button>
+  </div>
+
+  <div id="transcript-container" class="transcript-page">
+    <h1>ACADEMIC TRANSCRIPT - Iryna Vlasiuk</h1>
+    <p>
+      <strong> Major:</strong> Computer Science
+    </p>
+    <div class="semester-card">
+      <h3>FALL SEMESTER 2024</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th> Course Number</th>
+            <th> Course Name</th>
+            <th> Letter Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td> CS</td>
+            <td> 146</td>
+            <td> Data Struct & Alg</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> HIST</td>
+            <td> 15</td>
+            <td> Esntl US History</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> KIN</td>
+            <td> 36</td>
+            <td> Cross Train/Cond</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> KIN</td>
+            <td> 51A</td>
+            <td> Begin Aikido</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> NUFS</td>
+            <td> 9</td>
+            <td> Intro Human Nutr</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> NUFS</td>
+            <td> 163</td>
+            <td> Sci Phys Fit + Nutri</td>
+            <td><span class="grade-pill grade-a"> A- </span></td>
+          </tr>
+          <tr>
+            <td> PHIL</td>
+            <td> 134</td>
+            <td> Computers, Ethics, S</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="semester-card">
+      <h3>SPRING SEMESTER 2025</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th> Course Number</th>
+            <th> Course Name</th>
+            <th> Letter Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td> CCS</td>
+            <td> 1</td>
+            <td> Introcuction CCS</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 100W</td>
+            <td> Writing Workshop</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 147</td>
+            <td> Comp Architecture</td>
+            <td><span class="grade-pill grade-a"> A+ </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 149</td>
+            <td> Operating Systems</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 151</td>
+            <td> Object-Oriented Dsgn</td>
+            <td><span class="grade-pill grade-a"> A- </span></td>
+          </tr>
+          <tr>
+            <td> NUFS</td>
+            <td> 134</td>
+            <td> Comp Alt Medicine</td>
+            <td><span class="grade-pill grade-b"> B</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="semester-card">
+      <h3>FALL SEMESTER 2025</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th> Course Number</th>
+            <th> Course Name</th>
+            <th> Letter Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td> CS</td>
+            <td> 152</td>
+            <td> Progrmng Paradigms</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 154</td>
+            <td> Formal Lang & Comput</td>
+            <td><span class="grade-pill grade-b"> B </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 166</td>
+            <td> Informatio Security</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> CS</td>
+            <td> 176</td>
+            <td> Soc Network Analysis</td>
+            <td><span class="grade-pill grade-a"> A </span></td>
+          </tr>
+          <tr>
+            <td> MATH</td>
+            <td> 39</td>
+            <td> Linear Algebra I</td>
+            <td><span class="grade-pill grade-b"> B+ </span></td>
+          </tr>
+          <tr>
+            <td> MATH</td>
+            <td> 142</td>
+            <td> Intro to Comb</td>
+            <td><span class="grade-pill grade-a"> A</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>SJSU CUM GPA: 3.813</strong></p>
+    </div>
+    <button class="back-btn" onclick="location.reload()">Lock Transcript</button>
+
+    <a href="Resume.html" class="back-btn">Back to Home</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

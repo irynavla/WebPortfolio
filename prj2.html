@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 1: Mortgage Calculator Specification</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f4f7f6;
+    }
+
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #6200ee;
+      border-bottom: 3px solid #6200ee;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      color: #3700b3;
+      margin-top: 30px;
+      border-left: 5px solid #6200ee;
+      padding-left: 15px;
+    }
+
+    .meta-info {
+      background: #f1f1f1;
+      padding: 15px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #6200ee;
+      color: white;
+    }
+
+    .formula-box {
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: 'Courier New', monospace;
+      overflow-x: auto;
+    }
+
+    .important {
+      color: #d32f2f;
+      font-weight: bold;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .button {
+      background: linear-gradient(to right, #007bff, #a55eea);
+      color: white;
+      justify-self: center;
+      align-self: center;
+      padding: 6px 30px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      margin-top: 20px;
+      margin-left: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Mini Project: Mortgage Calculator</h1>
+
+    <div class="meta-info">
+      Course: CS 175 Spring 2026 <br>
+    </div>
+
+    <section>
+      <h2>Project Overview</h2>
+      <p>
+        This Android application is a functional mortgage calculator designed to
+        help users estimate monthly payments based on loan principles, interest
+        rates, and specific loan terms. The app is built as a single-activity
+        application focused on clean UI design and robust input validation.
+      </p>
+    </section>
+    <section id="features">
+      <h2>Features & Requirements</h2>
+      <ul>
+        <li><strong>Principal Input:</strong> An <code>EditText</code> field for floating-point values with a maximum of
+          2 decimal places.</li>
+        <li><strong>Interest Rate:</strong> A <code>SeekBar</code> ranging from 0.0% to 20.0%, defaulting to 10.0%.</li>
+        <li><strong>Loan Term:</strong> A <code>RadioGroup</code> with options for 15, 20, and 30 years.
+          <span class="badge">Default: 15 Years</span>
+        </li>
+        <li><strong>Taxes & Insurance:</strong> A <code>CheckBox</code> to toggle an additional 0.1% fee (default is
+          unchecked).</li>
+        <li><strong>Uninstall Capability:</strong> A dedicated button to remove the app from the device.
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2>UI & Default Values</h2>
+      <table>
+        <tr>
+          <th>Element</th>
+          <th>Requirement</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td><strong>App Name</strong></td>
+          <td>Custom Label</td>
+          <td>"Mortgage Calculator by YourName"</td>
+        </tr>
+        <tr>
+          <td><strong>Principal</strong></td>
+          <td>EditText</td>
+          <td>Floating-point input; max 2 decimal places</td>
+        </tr>
+        <tr>
+          <td><strong>Interest Rate</strong></td>
+          <td>SeekBar</td>
+          <td>Range: 0.0% - 20.0%; Defaults to 10.0% </td>
+        </tr>
+        <tr>
+          <td><strong>Loan Term</strong></td>
+          <td>RadioGroup</td>
+          <td>Options: 15, 20, 30 years; <strong>15 years selected by default</strong> </td>
+        </tr>
+        <tr>
+          <td><strong>Taxes/Insurance</strong></td>
+          <td>CheckBox</td>
+          <td>0.1% of Principal; Defaults to unchecked</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Calculation Formulas</h2>
+      <p>The monthly payment (M) is calculated based on whether interest exists:</p>
+      <div class="formula-box">
+        // If Interest Rate is 0%:<br>
+        M = (P / N) + T <br><br>
+
+        // If Interest Rate > 0%:<br>
+        M = [P * J / (1 - (1 + J)^-N)] + T
+      </div>
+      <ul>
+        <li><strong>P:</strong> Principal </li>
+        <li><strong>J:</strong> Monthly interest (Annual rate / 12) </li>
+        <li><strong>N:</strong> Number of months (Years * 12) </li>
+        <li><strong>T:</strong> Monthly taxes/insurance (0.1% * P if selected)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Requirements</h2>
+      <ul>
+        <li><strong>View Binding:</strong> Do not use <code>findViewById</code>.</li>
+        <li><strong>Layout:</strong> Use <code>ConstraintLayout</code> without nested layouts.
+        </li>
+        <li><strong>Testing:</strong> At least 3 JUnit test cases for calculations.</li>
+        <li><strong>Uninstall:</strong> Include a button to trigger app uninstallation via Intent.</li>
+        <li><strong>Input Validation:</strong> Prevent crashes on empty inputs or excessive decimal places.</li>
+      </ul>
+    </section>
+  </div>
+  <a href="Resume.html" class="button">Back to Resume</a>
+
+</body>
+
+</html>
